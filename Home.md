@@ -5,7 +5,7 @@ when i first came across SCAD i thought it would be waaay too much work to learn
 * [BOSL](https://openscad.org/libraries.html#BOSL)
 > The Belfry OpenScad Library
 
-> by [revarbat](https://github.com/revarbat) Revar Desmera
+> by Revar Desmera [revarbat](https://github.com/revarbat)
 
 > No input from original author in 5 years, most recent update 2 years ago
 
@@ -24,6 +24,11 @@ when i first came across SCAD i thought it would be waaay too much work to learn
 * [dotSCAD](https://openscad.org/libraries.html#dotSCAD)
 * [NopSCADlib](https://openscad.org/libraries.html#NopSCADlib)
 * [UB.scad](https://openscad.org/libraries.html#UB.scad)
+> UB.scad
+
+> by Ulrich Bär [UBaer21](https://github.com/UBaer21)
+
+> This [library](https://raw.githubusercontent.com/UBaer21/UB.scad/main/libraries/ub.scad) (right click save as) is a full 3Dprinting workflow solution for [openSCAD](https://www.openscad.org/) v.21 and above. There are a lot of settings available but most is using pre configuration - so you can start with the [template](https://github.com/UBaer21/UB.scad/blob/main/examples/Template/TempUB.scad) but also just with include<ub.scad>
 * [Functional OpenSCAD](https://openscad.org/libraries.html#FunctionalOpenSCAD)
 * [Constructive](https://openscad.org/libraries.html#constructive)
 * [StoneAgeLib](https://openscad.org/libraries.html#StoneAgeLib)
