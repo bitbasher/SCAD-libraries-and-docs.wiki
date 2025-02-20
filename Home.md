@@ -32,6 +32,11 @@ when i first came across SCAD i thought it would be waaay too much work to learn
 * [Functional OpenSCAD](https://openscad.org/libraries.html#FunctionalOpenSCAD)
 * [Constructive](https://openscad.org/libraries.html#constructive)
 * [StoneAgeLib](https://openscad.org/libraries.html#StoneAgeLib)
+> All sorts of scripts for OpenSCAD.
+
+> under active development
+
+> by [Stone-Age-Sculptor](https://github.com/Stone-Age-Sculptor)
 * [BOLTS](https://openscad.org/libraries.html#BOLTS)
 > BOLTS is an Open Library for Technical Specifications.
 
@@ -39,10 +44,12 @@ when i first came across SCAD i thought it would be waaay too much work to learn
 
 > last update was 3 years ago, uses [python 3.6 (unsupported)](https://en.wikipedia.org/wiki/History_of_Python)
 
-> This repository contains all the tools and data that are required to build the different distributions and the website.
+> This repository for the tools and data that are required for the library.
 * [Asset Collection AKA Snippet](https://github.com/AngeloNicoli/OpenSCAD-Snippet)
 
 > by [Angelo_Nicoli (Gengio)](https://github.com/AngeloNicoli)
+
+> under current development
 
 > A collection of OpenSCAD Scripts. There are some mechanical parts, as well as furniture and models that can be used as base mesh for 3D animations and game design. [Snippet Documentation](https://github.com/AngeloNicoli/OpenSCAD-Snippet/blob/main/README.md)
 ## [Single Topic](https://openscad.org/libraries.html#singletopic)
