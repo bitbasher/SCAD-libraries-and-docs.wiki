@@ -33,6 +33,13 @@ when i first came across SCAD i thought it would be waaay too much work to learn
 * [Constructive](https://openscad.org/libraries.html#constructive)
 * [StoneAgeLib](https://openscad.org/libraries.html#StoneAgeLib)
 * [BOLTS](https://openscad.org/libraries.html#BOLTS)
+> BOLTS is an Open Library for Technical Specifications.
+
+> by Bernd Hahnebach [berndhahnebach](https://github.com/berndhahnebach)
+
+> last update was 3 years ago, uses [python 3.6 (unsupported)](https://en.wikipedia.org/wiki/History_of_Python)
+
+> This repository contains all the tools and data that are required to build the different distributions and the website.
 * [Asset Collection](https://openscad.org/libraries.html#Assets)
 
 ## [Single Topic](https://openscad.org/libraries.html#singletopic)
