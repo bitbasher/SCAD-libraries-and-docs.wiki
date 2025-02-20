@@ -32,7 +32,7 @@ when i first came across SCAD i thought it would be waaay too much work to learn
 * [Functional OpenSCAD](https://openscad.org/libraries.html#FunctionalOpenSCAD)
 * [Constructive](https://openscad.org/libraries.html#constructive)
 * [StoneAgeLib](https://openscad.org/libraries.html#StoneAgeLib)
-> All sorts of scripts for OpenSCAD.
+> All sorts of scripts for OpenSCAD. [Documentation](https://en.wikipedia.org/wiki/Ruby_(programming_language))
 
 > under active development
 
