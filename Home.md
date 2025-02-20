@@ -40,8 +40,11 @@ when i first came across SCAD i thought it would be waaay too much work to learn
 > last update was 3 years ago, uses [python 3.6 (unsupported)](https://en.wikipedia.org/wiki/History_of_Python)
 
 > This repository contains all the tools and data that are required to build the different distributions and the website.
-* [Asset Collection](https://openscad.org/libraries.html#Assets)
+* [Asset Collection AKA Snippet](https://github.com/AngeloNicoli/OpenSCAD-Snippet)
 
+> by [Angelo_Nicoli (Gengio)](https://github.com/AngeloNicoli)
+
+> A collection of OpenSCAD Scripts. There are some mechanical parts, as well as furniture and models that can be used as base mesh for 3D animations and game design. [Snippet Documentation](https://github.com/AngeloNicoli/OpenSCAD-Snippet/blob/main/README.md)
 ## [Single Topic](https://openscad.org/libraries.html#singletopic)
 * [Round Anything](https://openscad.org/libraries.html#RoundAnything)
 * [Mark's Enclosure Helper](https://openscad.org/libraries.html#MarksEnclosureHelper)
