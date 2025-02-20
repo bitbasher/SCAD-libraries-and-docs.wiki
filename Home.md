@@ -1,1 +1,29 @@
-Welcome to the SCAD-libraries-and-docs wiki!
+# Welcome to the SCAD-libraries-and-docs wiki
+
+when i first came across SCAD i thought it would be waaay too much work to learn a new programming language, especially as the only way to check that a bit of code is working is to execute it and hope that it actually generates a visible object. That is why most design programs provide instant feedback using an on-screen, 3D representation of objects being modeled. 
+## [General](https://openscad.org/libraries.html#general)
+* [BOSL](https://openscad.org/libraries.html#BOSL)
+* [BOSL2](https://openscad.org/libraries.html#BOSL2)
+* [dotSCAD](https://openscad.org/libraries.html#dotSCAD)
+* [NopSCADlib](https://openscad.org/libraries.html#NopSCADlib)
+* [UB.scad](https://openscad.org/libraries.html#UB.scad)
+* [Functional OpenSCAD](https://openscad.org/libraries.html#FunctionalOpenSCAD)
+* [Constructive](https://openscad.org/libraries.html#constructive)
+* [StoneAgeLib](https://openscad.org/libraries.html#StoneAgeLib)
+* [BOLTS](https://openscad.org/libraries.html#BOLTS)
+* [Asset Collection](https://openscad.org/libraries.html#Assets)
+
+## [Single Topic](https://openscad.org/libraries.html#singletopic)
+* [Round Anything](https://openscad.org/libraries.html#RoundAnything)
+* [Mark's Enclosure Helper](https://openscad.org/libraries.html#MarksEnclosureHelper)
+* [funcutils](https://openscad.org/libraries.html#funcutils)
+* [threads.scad Module](https://openscad.org/libraries.html#threads.scad)
+* [Smooth Primitives Library](https://openscad.org/libraries.html#SmoothPrimitives)
+* [Function Plotting Library](https://openscad.org/libraries.html#FunctionPlotting)
+* [ClosePoints Library](https://openscad.org/libraries.html#ClosePoints)
+* [Tray Library](https://openscad.org/libraries.html#Tray)
+* [YAPP Generator](https://openscad.org/libraries.html#YAPP)
+* [STEMFIE Parts Library](https://openscad.org/libraries.html#STEMFIE)
+* [Catch'n'Hole](https://openscad.org/libraries.html#catchnhole)
+* [Pathbuilder](https://openscad.org/libraries.html#pathbuilder)
+* [Altair's 2D Library](https://openscad.org/libraries.html#a2d)
