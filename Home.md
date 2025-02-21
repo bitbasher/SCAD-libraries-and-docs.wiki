@@ -1,6 +1,9 @@
 # Welcome to the SCAD-libraries-and-docs wiki
 
-when i first came across SCAD i thought it would be waaay too much work to learn a new programming language, especially as the only way to check that a bit of code is working is to execute it and hope that it actually generates a visible object. That is why most design programs provide instant feedback using an on-screen, 3D representation of objects being modeled. 
+when i first came across SCAD i thought it would be waaay too much work to learn a new programming language, especially as the only way to check that a bit of code is working is to execute it and hope that it actually generates a visible object. That is why most design programs provide instant feedback using an on-screen, 3D representation of objects being modeled.
+
+[`Comparing Feature by Library`](SCADLibrariesComparison.scad):
+
 ## [OpenSCAD Libraries List](https://openscad.org/libraries.html#general)
 * BOSL contributions
 > The [Belfry OpenSCAD Library - BOSL](https://openscad.org/libraries.html#BOSL)
