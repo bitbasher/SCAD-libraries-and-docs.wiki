@@ -5,7 +5,7 @@ when i first came across SCAD i thought it would be waaay too much work to learn
 * BOSL contributions
 > The [Belfry OpenSCAD Library - BOSL](https://openscad.org/libraries.html#BOSL)
 
-> by Revar Desmera @revarbat
+> by Revar Desmera @github/revarbat
 
 > No input from original author in 5 years, most recent update 2 years ago
 
