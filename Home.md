@@ -1,15 +1,15 @@
 # Welcome to the SCAD-libraries-and-docs wiki
 
 when i first came across SCAD i thought it would be waaay too much work to learn a new programming language, especially as the only way to check that a bit of code is working is to execute it and hope that it actually generates a visible object. That is why most design programs provide instant feedback using an on-screen, 3D representation of objects being modeled. 
-## [General](https://openscad.org/libraries.html#general)
-* [BOSL](https://openscad.org/libraries.html#BOSL)
-> The Belfry OpenScad Library
+## [OpenSCAD Libraries List](https://openscad.org/libraries.html#general)
+* BOSL contributions
+> The [Belfry OpenSCAD Library - BOSL](https://openscad.org/libraries.html#BOSL)
 
 > by Revar Desmera [revarbat](https://github.com/revarbat)
 
 > No input from original author in 5 years, most recent update 2 years ago
 
-> A library of tools, shapes, and helpers to make OpenScad easier to use.
+> A library of tools, shapes, and helpers to make OpenSCAD easier to use.
 > This library is a set of useful tools, shapes and manipulators that I developed while working on various projects, including large ones like the Snappy-Reprap printed 3D printer.
 * [BOSL2](https://openscad.org/libraries.html#BOSL2)
 > The Belfry OpenScad Library, v2
