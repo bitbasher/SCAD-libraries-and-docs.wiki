@@ -25,15 +25,14 @@ when i first came across SCAD i thought it would be waaay too much work to learn
 * [dotSCAD](https://openscad.org/libraries.html#dotSCAD)
 * [NopSCADlib](https://openscad.org/libraries.html#NopSCADlib)
 * [UB.scad](https://openscad.org/libraries.html#UB.scad)
-> UB.scad
 
 > by Ulrich Bär [UBaer21](https://github.com/UBaer21)
 
-> This [library](https://raw.githubusercontent.com/UBaer21/UB.scad/main/libraries/ub.scad) (right click save as) is a full 3Dprinting workflow solution for [openSCAD](https://www.openscad.org/) v.21 and above. There are a lot of settings available but most is using pre configuration - so you can start with the [template](https://github.com/UBaer21/UB.scad/blob/main/examples/Template/TempUB.scad) but also just with include<ub.scad>
+> This [library](https://raw.githubusercontent.com/UBaer21/UB.scad/main/libraries/ub.scad) is a full 3Dprinting workflow solution for [openSCAD](https://www.openscad.org/) v.21 and later. There are a lot of settings available but most is using pre configuration - so you can start with the [template](https://github.com/UBaer21/UB.scad/blob/main/examples/Template/TempUB.scad) but also just with include<ub.scad>
 * [Functional OpenSCAD](https://openscad.org/libraries.html#FunctionalOpenSCAD)
 * [Constructive](https://openscad.org/libraries.html#constructive)
 * [StoneAgeLib](https://openscad.org/libraries.html#StoneAgeLib)
-> All sorts of scripts for OpenSCAD. [Documentation](https://en.wikipedia.org/wiki/Ruby_(programming_language))
+> All sorts of [scripts for OpenSCAD](https://github.com/bitbasher/StoneAgeLib/wiki).
 
 > under active development
 
@@ -45,7 +44,7 @@ when i first came across SCAD i thought it would be waaay too much work to learn
 
 > last update was 3 years ago, uses [python 3.6 (unsupported)](https://en.wikipedia.org/wiki/History_of_Python)
 
-> This repository for the tools and data that are required for the library.
+> This repository is for the tools and data that are required for the library.
 * [Asset Collection AKA Snippet](https://github.com/AngeloNicoli/OpenSCAD-Snippet)
 
 > by [Angelo_Nicoli (Gengio)](https://github.com/AngeloNicoli)
