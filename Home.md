@@ -23,7 +23,6 @@ when i first came across SCAD i thought it would be waaay too much work to learn
 
 > Requires OpenSCAD 2021.01 or later.
 * [dotSCAD](https://openscad.org/libraries.html#dotSCAD)
-* [funcutils](https://openscad.org/libraries.html#funcutils) [GitHub](https://github.com/thehans/funcutils/)
 * [FunctionalOpenSCAD](https://openscad.org/libraries.html#FunctionalOpenSCAD) [GitHub](https://github.com/thehans/FunctionalOpenSCAD)
 * [NopSCADlib](https://openscad.org/libraries.html#NopSCADlib)
 * [UB.scad](https://openscad.org/libraries.html#UB.scad)
@@ -57,7 +56,7 @@ when i first came across SCAD i thought it would be waaay too much work to learn
 ## [Single Topic](https://openscad.org/libraries.html#singletopic)
 * [Round Anything](https://openscad.org/libraries.html#RoundAnything)
 * [Mark's Enclosure Helper](https://openscad.org/libraries.html#MarksEnclosureHelper)
-* [funcutils](https://openscad.org/libraries.html#funcutils)
+* [funcutils](https://openscad.org/libraries.html#funcutils) [GitHub](https://github.com/thehans/funcutils/)
 * [threads.scad Module](https://openscad.org/libraries.html#threads.scad)
 * [Smooth Primitives Library](https://openscad.org/libraries.html#SmoothPrimitives)
 * [Function Plotting Library](https://openscad.org/libraries.html#FunctionPlotting)
