@@ -23,6 +23,8 @@ when i first came across SCAD i thought it would be waaay too much work to learn
 
 > Requires OpenSCAD 2021.01 or later.
 * [dotSCAD](https://openscad.org/libraries.html#dotSCAD)
+* [funcutils](https://openscad.org/libraries.html#funcutils) [GitHub](https://github.com/thehans/funcutils/)
+* [FunctionalOpenSCAD](https://openscad.org/libraries.html#FunctionalOpenSCAD) [GitHub](https://github.com/thehans/FunctionalOpenSCAD)
 * [NopSCADlib](https://openscad.org/libraries.html#NopSCADlib)
 * [UB.scad](https://openscad.org/libraries.html#UB.scad)
 
